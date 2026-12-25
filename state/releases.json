@@ -18,13 +18,13 @@
     "sha256": "0c0c21e5296c824c1b4fbe8e4890778a38ab757e3ddf572c61971f996336f050"
   },
   "stremio": {
-    "releaseKey": "upstream:com.stremio.pal:2.1.4:29:9112e942a4ab493586941fd6e3b5a642655e2fd762b01101b09b902cec18251c",
-    "releaseTag": "2.1.4",
+    "releaseKey": "upstream:com.stremio.pal:2.1.5:30:0c1a947d2d5f4c54b848d37aba486aba354525f470d486e13a9ea098b7b0d936",
+    "releaseTag": "2.1.5",
     "assetsKey": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "downloadURL": "https://dl.strem.io/apple/2.1.4b29/ios/stremio_iOS.ipa",
-    "version": "2.1.4",
-    "buildVersion": "29",
-    "sha256": "9112e942a4ab493586941fd6e3b5a642655e2fd762b01101b09b902cec18251c"
+    "downloadURL": "https://dl.strem.io/apple/2.1.5b30/ios/stremio_iOS.ipa",
+    "version": "2.1.5",
+    "buildVersion": "30",
+    "sha256": "0c1a947d2d5f4c54b848d37aba486aba354525f470d486e13a9ea098b7b0d936"
   },
   "nuvio-full": {
     "releaseKey": "453357615:2026-11-21T14:50:47Z",

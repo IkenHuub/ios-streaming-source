@@ -104,6 +104,16 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "2.1.5",
+          "buildVersion": "30",
+          "date": "2026-12-25",
+          "localizedDescription": "Stremio 2.1.5 (build 30).",
+          "downloadURL": "https://dl.strem.io/apple/2.1.5b30/ios/stremio_iOS.ipa",
+          "size": 91333907,
+          "sha256": "0c1a947d2d5f4c54b848d37aba486aba354525f470d486e13a9ea098b7b0d936",
+          "minOSVersion": "15.0"
+        },
+        {
           "version": "2.1.4",
           "buildVersion": "29",
           "date": "2026-12-07",
